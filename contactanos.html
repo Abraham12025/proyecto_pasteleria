@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Codificación de caracteres -->
+    <meta charset="UTF-8">
+    <!-- Escalado y diseño responsive en dispositivos móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la página (aparece en la pestaña del navegador) -->
+    <title>La Repostería del Meztiso</title>
+    <!-- Descripción para buscadores (SEO) -->
+    <meta name="description" content="Pastelería Quito">
+    <!-- Autor de la página -->
+    <meta name="author" content="pepito">
+    <!-- Ícono de la página (favicon) -->
+    <link rel="icon" href="imagenes/logo/logo-pesataña.png" type="image/x-icon">
+
+    <!-- Enlace a una hoja de estilos CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Para iconos -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+
+    <!-- Google Fonts -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+
+
+
+</head>
+
+<body id="top">
+
+
+    <!-- MENU -->
+    <header class="bg-dark py-1 heade">
+        <div class="position-fixed bottom-0 end-0 m-1 mb-3 d-flex gap-2 flecha">
+            <a href="#bottom" class="boton3">
+                <i class="bi bi-arrow-down-circle-fill fs-4"></i>
+            </a>
+            <a href="#top" class="boton3">
+                <i class="bi bi-arrow-up-circle-fill fs-4"></i>
+            </a>
+        </div>
+
+        <div class="container">
+            <nav class="navbar navbar-expand-md navbar-light py-0 fixed-top head men">
+                <!-- Logo -->
+                <a class="navbar-brand expan2 " href="index.html">
+                    <img src="imagenes/logo/logo-pagina.png" alt="Logo de marca" width="260px" height="40px">
+                </a>
+
+                <!-- Botón hamburguesa -->
+                <button class="navbar-toggler my-1 mx-1 mt-4" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menú colapsable -->
+                <div class="collapse navbar-collapse justify-content-end " id="menuPrincipal">
+                    <ul class="navbar-nav pt-3 submenu-mobile">
+                        <!-- Submenú desplegable -->
+
+                        <li class="nav-item me-4 dropdown">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                            <a class="nav-link dropdown-toggle" href="#" id="menuInicio" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                            </a>
+                            <ul class="dropdown-menu menu-c" aria-labelledby="menuInicio">
+                                <li><a class="dropdown-item" href="index.html#productos">Nuestros productos</a></li>
+                                <li><a class="dropdown-item" href="index.html#degustacion">Degustación</a></li>
+                                <li><a class="dropdown-item" href="index.html#regalo">Haz un regalo</a></li>
+                                <li><a class="dropdown-item" href="index.html#filosofia">Nuestra filosofía</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Submenú de TIENDA -->
+                        <li class="nav-item me-4 dropdown">
+                            <a class="nav-link" href="tienda.html">Tienda</a>
+                            <a class="nav-link dropdown-toggle" href="#" id="menuTienda" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"></a>
+                            <ul class="dropdown-menu menu-c" aria-labelledby="menuTienda">
+                                <li><a class="dropdown-item" href="tienda.html#productos">Productos</a></li>
+                                <li><a class="dropdown-item" href="tienda.html#degustacion">Degustación</a></li>
+                                <li><a class="dropdown-item" href="tienda.html#promociones">Promociones</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Submenú de CONOCENOS -->
+                        <li class="nav-item me-4 dropdown">
+                            <a class="nav-link" href="conocenos.html">Conócenos</a>
+                            <a class="nav-link dropdown-toggle" href="#" id="menuConocenos" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"></a>
+                            <ul class="dropdown-menu menu-c" aria-labelledby="menuConocenos">
+                                <li><a class="dropdown-item" href="conocenos.html#filosofia">Nuestra Filosofía</a></li>
+
+                                <li><a class="dropdown-item" href="conocenos.html#galeria">Galería</a></li>
+                                <li><a class="dropdown-item" href="conocenos.html#recomendaciones">Nuestros Clientes</a>
+                                </li>
+                            </ul>
+                        </li>
+
+
+                        <!-- Submenú de CONTACTANOS -->
+                        <li class="nav-item me-4 dropdown">
+                            <a class="nav-link" href="#top">Contáctanos</a>
+                            <a class="nav-link dropdown-toggle" href="#" id="menuContactanos" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"></a>
+                            <ul class="dropdown-menu menu-c" aria-labelledby="menuContactanos">
+                                <li><a class="dropdown-item" href="contactanos.html#informacion">Información</a></li>
+                                <li><a class="dropdown-item" href="contactanos.html#domicilio">Entregas</a>
+                                </li>
+                                <li><a class="dropdown-item" href="contactanos.html#regalo">Haz un regalo</a></li>
+                                <li><a class="dropdown-item" href="contactanos.html#preguntas">¿Dudas?</a>
+                                <li><a class="dropdown-item" href="contactanos.html#formulario">Hablemos</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- CONTACTANOS -->
+    <section class="py-5 bg-light rosa" id="informacion">
+        <div class="container-fluid pt-5">
+            <div class="row justify-content-center">
+
+                <!-- Título -->
+                <div class="col-12 text-center mb-5">
+                    <h3 class="fw-bold display-6 leboni">INFORMACIÓN</h3>
+                </div>
+
+                <!-- Tabla de información con estilo ampliado -->
+                <div class="col-md-10 tabla som">
+                    <div class="table-responsive som ">
+                        <table class="table table-bordered bg-dark fs-4 p-4 table-sm som">
+                            <tbody>
+                                <tr>
+                                    <th scope="row" class="w-25">Horario de atención</th>
+                                    <td>Lunes a Viernes, 9:00 a.m. - 6:00 p.m.</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Correo</th>
+                                    <!-- En "CORREO_SELECCIONADO" inserte el correo electronico con que se quiere contactar -->
+                                    <td><a href="CORREO_SELECCIONADO" class="col">ejemplo_correo.com</a></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Número de contacto</th>
+                                    <!-- En "NUMERO_CONTACTO" inserte el hipervinculo perteneciente a la cuenta de whapsapp con que se debe contactar -->
+                                    <td><a href="NUMERO_CONTACTO" class="col">090 000 000</a></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Dirección</th>
+                                    <!-- En "MAPA_DE_UBICAION" inserte el hipervinculo de la direccion del establecimiento -->
+                                    <td><a href="MAPA_DE_UBICAION" class="col">Andres Duran y
+                                            Alonso de
+                                            Angulo</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- this is a monster -->
+    <style>
+        .fondo-domicilio {
+            background-image: url('imagenes/domicilio/moto4.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 90vh;
+        }
+
+
+        @media (max-width: 768px) {
+            .fondo-domicilio {
+                background-image: url('imagenes/domicilio/moto5.png');
+
+            }
+        }
+    </style>
+    <!-- SOLICITA A DOMICILIO -->
+    <section class="container-fluid mt-5 bg-section text-center fondo-domicilio rega" id="domicilio">
+        <div class="container pt-5 text-white">
+            <h3 class="display-4">SOLICITA A DOMICILIO</h3>
+            <p class="fs-2 pt-5" style="color: white;">
+                ¿No tienes tiempo pero sí ganas de probar nuestras delicias?
+                Solicita nuestros envíos a domicilio por un módico precio.
+            </p>
+            <div onclick="window.location.href='https://web.whatsapp.com/'">
+                <button class="boton">HACER PEDIDO</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- HAZ UN REGALO -->
+    <section class="container-fluid mt-5 bg-section text-center rega rega-mostrar"
+        style="background-image: url('imagenes/regalo/regalo-george-dolgikh-esperan.jpg')" id="regalo">
+        <!-- <p>Foto de <a href="https://www.pexels.com/@GeorgeDolgikh" target="_blank">George Dolgikh</a> en <a href="https://www.pexels.com" target="_blank">Pexels</a>.</p> -->
+
+        <div class="container  pt-5 regalo-container">
+            <h3 class="display-6 " style="color: white;">HAZ UN REGALO</h3>
+            <p class="fs-4" style="color: white;">Si llegaste hasta aquí y piensas que uno de nuestro productos le puede
+                gustar a una persona especial, habla con nosotros.</p>
+            <div onclick="window.location.href='https://web.whatsapp.com/'">
+                <button class="boton">CONTÁCTANOS</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES -->
+    <section class="py-5" id="preguntas">
+        <div class="faq-container pt-5">
+            <h3 class="mb-4 text-center fw-bold leboni display-6">PREGUNTAS FRECUENTES</h3>
+            <div class="accordion tabla" id="faqAccordion">
+
+                <!-- Pregunta 1 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faq1">
+                        <button class="accordion-button fs-5" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#answer1" aria-expanded="true">
+                            ¿Cómo puedo hacer un pedido?
+                        </button>
+                    </h2>
+                    <div id="answer1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Puedes hacer un pedido en línea desde nuestra sección de productos o llamando directamente a
+                            nuestro número de contacto.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pregunta 2 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faq2">
+                        <button class="accordion-button collapsed fs-5" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#answer2" aria-expanded="false">
+                            ¿Con cuánta anticipación debo pedir un pastel personalizado?
+                        </button>
+                    </h2>
+                    <div id="answer2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Te recomendamos hacer tu pedido al menos 3 días antes de la fecha deseada para asegurar
+                            disponibilidad.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pregunta 3 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faq3">
+                        <button class="accordion-button collapsed fs-5" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#answer3" aria-expanded="false">
+                            ¿Hacen entregas a domicilio?
+                        </button>
+                    </h2>
+                    <div id="answer3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Sí, ofrecemos servicio de entrega a domicilio en zonas seleccionadas. Consulta
+                            disponibilidad al hacer tu pedido.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FORMULARIO DE CONTACTO -->
+
+    <section class="py-5 rosa" id="formulario">
+        <div class="container pt-5 rosa" style="max-width: 600px;">
+            <h3 class="text-center mb-4 fw-bold leboni display-6">Contáctanos</h3>
+            <form action="" method="POST" class="tabla">
+                <!-- Protección anti-spam opcional -->
+                <input type="hidden" name="_captcha" value="false">
+
+                <!-- Redirección después del envío -->
+                <!-- <input type="hidden" name="_next" value="contactanos.html#informacion"> -->
+
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre</label>
+                    <input type="text" class="form-control" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="correo" class="form-label">Correo electrónico</label>
+                    <input type="email" class="form-control" id="correo" name="email" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="mensaje" class="form-label">Mensaje</label>
+                    <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required></textarea>
+                </div>
+
+                <div class="text-center">
+                    <button type="submit" class="boton2 fs-4">Enviar</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- GIF GENERAL -->
+    <div class="text-center py-0">
+        <img width="100%" height="650px" src="imagenes/gif/choco2.gif" class="img-flud gif-dos" alt="mas pasteles"
+            class="img-fluid mb-3">
+    </div>
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+        <div id="bottom"></div>
+        <section class="text-light py-5 pie">
+            <div class="container">
+                <div class="row sep">
+                    <!-- NAVEGACION DE ABAJO -->
+                    <div class="col-md-4">
+                        <nav>
+                            <h5>Navegación</h5>
+                            <ul class="list-unstyled">
+                                <li class="col"><a href="index.html" class="col">Inicio</a></li>
+                                <li><a href="tienda.html" class="col">Tienda</a></li>
+                                <li><a href="conocenos.html" class="col">Conócenos</a></li>
+                                <li><a href="contactanos.html" class="col">Contáctanos</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <!-- NUMERO Y ENTREGAS -->
+                    <div class="col-md-4">
+                        <h4>Contáctanos</h4>
+                        <ul class="list-unstyled">
+                            <!-- En "CORREO_SELECCIONADO" inserte el correo electronico con que se quiere contactar -->
+                            <li><a href="CORREO_SELECCIONADO" class="col">ejemplo_correo.com</a>
+                            </li>
+                            <!-- En el apartado de "LINK", se coloca el hipervinculo de whatsapp o telegram -->
+                            <li><a href="LINK" class="col">0900000000</a></li>
+                            <!-- En el apartado de "LINK", se coloca el hipervinculo de ubicacion en el mapa -->
+                            <li><a href="LINK" class="col">Andres Duran y Alonso de Angulo</a></li>
+                        </ul>
+                    </div>
+                    <!-- REDES SOCIALES -->
+                    <div class="col-md-4">
+                        <h4>Redes Sociales</h4>
+                        <div class="d-flex gap-3 ">
+                            <!-- En el apartado de "href", se coloca el hipervinculo de la red social elegida-->
+                            <a href="https://www.facebook.com/?locale=es_LA" target="_blank" class="text-light fs-2">
+                                <i class="bi bi-facebook logos"></i>
+                            </a>
+                            <!-- En el apartado de "href", se coloca el hipervinculo de la red social elegida-->
+                            <a href="https://www.tiktok.com/foryou" target="_blank" class="text-light fs-2">
+                                <i class="bi bi-tiktok logos"></i>
+                            </a>
+                            <!-- En el apartado de "href", se coloca el hipervinculo de la red social elegida-->
+                            <a href="https://www.instagram.com" target="_blank" class="text-light fs-2">
+                                <i class="bi bi-instagram logos"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+</body>
+
+</html>

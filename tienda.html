@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Codificación de caracteres -->
+    <meta charset="UTF-8">
+    <!-- Escalado y diseño responsive en dispositivos móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la página (aparece en la pestaña del navegador) -->
+    <title>La Repostería del Meztiso</title>
+    <!-- Descripción para buscadores (SEO) -->
+    <meta name="description" content="Pastelería Quito">
+    <!-- Autor de la página -->
+    <meta name="author" content="pepito">
+    <!-- Ícono de la página (favicon) -->
+    <link rel="icon" href="imagenes/logo/logo-pesataña.png" type="image/x-icon">
+
+    <!-- Enlace a una hoja de estilos CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Para iconos -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+
+    <!-- Google Fonts -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+
+
+
+</head>
+
+<body id="top">
+
+
+    <!-- MENU -->
+    <header class="bg-dark py-1 heade">
+        <div class="position-fixed bottom-0 end-0 m-1 mb-3 d-flex gap-2 flecha">
+            <a href="#bottom" class="boton3">
+                <i class="bi bi-arrow-down-circle-fill fs-4"></i>
+            </a>
+            <a href="#top" class="boton3">
+                <i class="bi bi-arrow-up-circle-fill fs-4"></i>
+            </a>
+        </div>
+
+        <div class="container">
+            <nav class="navbar navbar-expand-md navbar-light py-0 fixed-top head men">
+                <!-- Logo -->
+                <a class="navbar-brand expan2" href="index.html">
+                    <img src="imagenes/logo/logo-pagina.png" alt="Logo de marca" width="260px" height="40px">
+                </a>
+
+                <!-- Botón hamburguesa -->
+                <button class="navbar-toggler my-1 mx-1 mt-4" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menú colapsable -->
+                <div class="collapse navbar-collapse justify-content-end " id="menuPrincipal">
+                    <ul class="navbar-nav pt-3 submenu-mobile">
+                        <!-- Submenú de INICIO -->
+                        <li class="nav-item me-4 dropdown">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                            <a class="nav-link dropdown-toggle" href="#" id="menuInicio" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"></a>
+                            <ul class="dropdown-menu menu-c" aria-labelledby="menuInicio">
+                                <li><a class="dropdown-item" href="index.html#productos">Nuestros productos</a></li>
+                                <li><a class="dropdown-item" href="index.html#degustacion">Degustación</a></li>
+                                <li><a class="dropdown-item" href="index.html#regalo">Haz un regalo</a></li>
+                                <li><a class="dropdown-item" href="index.html#filosofia">Nuestra filosofía</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Submenú de TIENDA -->
+                        <li class="nav-item me-4 dropdown">
+                            <a class="nav-link" href="#top">Tienda</a>
+                            <a class="nav-link dropdown-toggle" href="#" id="menuTienda" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"></a>
+                            <ul class="dropdown-menu menu-c" aria-labelledby="menuTienda">
+                                <li><a class="dropdown-item" href="tienda.html#productos">Productos</a></li>
+                                <li><a class="dropdown-item" href="tienda.html#degustacion">Degustación</a></li>
+                                <li><a class="dropdown-item" href="tienda.html#promociones">Promociones</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Submenú de CONOCENOS -->
+                        <li class="nav-item me-4 dropdown">
+                            <a class="nav-link" href="conocenos.html">Conócenos</a>
+                            <a class="nav-link dropdown-toggle" href="#" id="menuConocenos" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"></a>
+                            <ul class="dropdown-menu menu-c" aria-labelledby="menuConocenos">
+                                <li><a class="dropdown-item" href="conocenos.html#filosofia">Nuestra Filosofía</a></li>
+
+                                <li><a class="dropdown-item" href="conocenos.html#galeria">Galería</a></li>
+                                <li><a class="dropdown-item" href="conocenos.html#recomendaciones">Nuestros Clientes</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Submenú de CONOCENOS -->
+                        <li class="nav-item me-4 dropdown">
+                            <a class="nav-link" href="contactanos.html">Contáctanos</a>
+                            <a class="nav-link dropdown-toggle" href="#" id="menuContactanos" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"></a>
+                            <ul class="dropdown-menu menu-c" aria-labelledby="menuContactanos">
+                                <li><a class="dropdown-item" href="contactanos.html#informacion">Información</a></li>
+                                <li><a class="dropdown-item" href="contactanos.html#domicilio">Entregas</a>
+                                </li>
+                                <li><a class="dropdown-item" href="contactanos.html#regalo">Haz un regalo</a></li>
+                                <li><a class="dropdown-item" href="contactanos.html#preguntas">¿Dudas?</a>
+                                <li><a class="dropdown-item" href="contactanos.html#formulario">Hablemos</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- Vista de tienda -->
+
+    <section class="py-5 text-center" id="productos">
+        <div class="container pt-5">
+            <div class="mb-5">
+                <h3 class="display-4 mb-4 leboni">NUESTROS PRODUCTOS</h3>
+            </div>
+            <div class="row g-4">
+
+                <!-- PRODUCTO 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100" style="border-radius: 20px; border: 1px solid #ddd;">
+                        <img src="imagenes/dulces/pastel2.jpg" class="card-img-top" alt="pastel"
+                            style="border-radius: 20px 20px 0 0;">
+                        <div class="card-body d-flex flex-column" style="border-radius: 0 0 20px 20px;">
+                            <h4 class="leboni card-title py-2" style="background-color: #FFA8A8; border-radius: 12px;">
+                                Pastel de Vainilla</h4>
+                            <p class="card-text qui cacao">Torta clásica de vainilla con relleno glaseado y textura
+                                esponjosa.</p>
+                            <p class="leboni2">Precio: $10.00</p>
+                            <!-- En el apartado de "href" se debe de colocar el hipervinculo de contacto de whapsapp o telegram -->
+                            <a href="https://web.whatsapp.com/" class="mt-auto">
+                                <button class="mt-3 boton2 w-100">... COMPRAR ...</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100" style="border-radius: 20px; border: 1px solid #ddd;">
+                        <img src="imagenes/dulces/pchocolate.jpg" class="card-img-top" alt="pastel chocolate"
+                            style="border-radius: 20px 20px 0 0;">
+                        <div class="card-body d-flex flex-column" style="border-radius: 0 0 20px 20px;">
+                            <h4 class="leboni card-title py-2" style="background-color: #FFA8A8; border-radius: 12px;">
+                                Pastel de Chocolate</h4>
+                            <p class="card-text qui cacao">Torta de chocolate con relleno cremoso y cubierta de
+                                chocolate ecuatoriano semiamargo.</p>
+                            <p class="leboni2">Precio: $10.00</p>
+                            <!-- En el apartado de "href" se debe de colocar el hipervinculo de contacto de whapsapp o telegram -->
+                            <a href="https://web.whatsapp.com/" class="mt-auto">
+                                <button class="mt-3 boton2 w-100">... COMPRAR ...</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100" style="border-radius: 20px; border: 1px solid #ddd;">
+                        <img src="imagenes/dulces/pastelfresa.jpg" class="card-img-top" alt="pastel fresa"
+                            style="border-radius: 20px 20px 0 0;">
+                        <div class="card-body d-flex flex-column" style="border-radius: 0 0 20px 20px;">
+                            <h4 class="leboni card-title py-2" style="background-color: #FFA8A8; border-radius: 12px;">
+                                Pastel de Fresa</h4>
+                            <p class="card-text">Delicioso pastel con glaseado de crema y frutillas, con relleno cremoso
+                                y más frutillas.</p>
+                            <p class="leboni2">Precio: $15.00</p>
+                            <!-- En el apartado de "href" se debe de colocar el hipervinculo de contacto de whapsapp o telegram -->
+                            <a href="https://web.whatsapp.com/" class="mt-auto">
+                                <button class="mt-3 boton2 w-100">... COMPRAR ...</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 4 -->
+                <div class="col-md-4">
+                    <div class="card h-100" style="border-radius: 20px; border: 1px solid #ddd;">
+                        <img src="imagenes/dulces/galletas.jpg" class="card-img-top" alt="galletas"
+                            style="border-radius: 20px 20px 0 0;">
+                        <div class="card-body d-flex flex-column" style="border-radius: 0 0 20px 20px;">
+                            <h4 class="leboni card-title py-2" style="background-color: #FFA8A8; border-radius: 12px;">
+                                Galletas de Mantequilla</h4>
+                            <p class="card-text">Galletas con azúcar caramelizada, suaves y deliciosas.</p>
+                            <p class="leboni2">Precio: $0.15 por unidad</p>
+                            <!-- En el apartado de "href" se debe de colocar el hipervinculo de contacto de whapsapp o telegram -->
+                            <a href="https://web.whatsapp.com/" class="mt-auto">
+                                <button class="mt-3 boton2 w-100">... COMPRAR ...</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 5 -->
+                <div class="col-md-4">
+                    <div class="card h-100" style="border-radius: 20px; border: 1px solid #ddd;">
+                        <img src="imagenes/dulces/bohemios.jpg" class="card-img-top" alt="bohemios"
+                            style="border-radius: 20px 20px 0 0;">
+                        <div class="card-body d-flex flex-column" style="border-radius: 0 0 20px 20px;">
+                            <h4 class="leboni card-title py-2" style="background-color: #FFA8A8; border-radius: 12px;">
+                                Bohemios</h4>
+                            <p class="card-text">Delicias de bizcochuelo con cubierta de chocolate clásico o blanco.</p>
+                            <p class="leboni2">Precio: $0.10 por unidad</p>
+                            <!-- En el apartado de "href" se debe de colocar el hipervinculo de contacto de whapsapp o telegram -->
+                            <a href="https://web.whatsapp.com/" class="mt-auto">
+                                <button class="mt-3 boton2 w-100">... COMPRAR ...</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 6 -->
+                <div class="col-md-4">
+                    <div class="card h-100" style="border-radius: 20px; border: 1px solid #ddd;">
+                        <img src="imagenes/dulces/pan-mora.jpg" class="card-img-top" alt="pan de mora"
+                            style="border-radius: 20px 20px 0 0;">
+                        <div class="card-body d-flex flex-column" style="border-radius: 0 0 20px 20px;">
+                            <h4 class="leboni card-title py-2" style="background-color: #FFA8A8; border-radius: 12px;">
+                                Pan de Mora</h4>
+                            <p class="card-text">Pan dulce relleno con mermelada de mora con trocitos de fruta.</p>
+                            <p class="leboni2">Precio: $0.60 por unidad</p>
+                            <!-- En el apartado de "href" se debe de colocar el hipervinculo de contacto de whapsapp o telegram -->
+                            <a href="https://web.whatsapp.com/" class="mt-auto">
+                                <button class="mt-3 boton2 w-100">... COMPRAR ...</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- CAJA DE DEGUSTACION -->
+    <section class="bg-light py-5" id="degustacion">
+        <div class="container pt-5">
+            <div class="row align-items-center">
+
+                <!-- Texto -->
+                <div class="col-md-6 mb-4 mb-md-0 ">
+                    <h3 class="text-center display-6 leboni">CAJA DE DEGUSTACION</h3>
+                    <p>Nuestro paquete de muestra contiene las porciones de nuestros bocadillos y porciones pequeñas,
+                        pero igualmente apetitosas, de nuestros pasteles mas solicitados. Para ser exactos, el cliente
+                        podrá encontrar en esta:</p>
+                    <ul>
+                        <li>Galletas</li>
+                        <li>Bohemios</li>
+                        <li>Mini pastel clásico</li>
+                        <li>Mini pastel de chocolate</li>
+                        <li>Glaseados populares</li>
+                    </ul>
+                </div>
+
+                <!-- Imagen y botón -->
+                <div class="col-md-6 text-center d-flex flex-column align-items-center">
+
+                    <img style="border-radius: 40px;" src="imagenes/caja de degustacion/caja-sufyan.jpg"
+                        class="img-fluid mb-3 flotando" alt="no veo">
+                    <!-- <p>Foto de <a href="https://unsplash.com/@jsufyan" target="_blank">Sufyan</a> en <a href="https://unsplash.com" target="_blank">Unsplash</a>.</p> -->
+
+                    <!-- En el apartado de "href" se debe de colocar el hipervinculo de contacto de whapsapp o telegram -->
+                    <div onclick="window.location.href='https://web.whatsapp.com/'">
+                        <button class="boton">COMPRAR</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Promociones -->
+    <section class="container-fluid mt-5 bg-section text-center roga " id="promociones"
+        style="background-image: url('imagenes/fondo-promo/bekky-bekks-IVu7IdqbTa0-unsplash2.jpg');">
+        <!-- <p>Foto de <a href="https://www.unsplash.com/@bekky-bekks" target="_blank">bekky-bekks</a> en <a href="https://www.unsplash.com" target="_blank">Unsplash</a>.</p> -->
+
+        <div class="container  pt-5 text-align">
+            <h3 class="display-4 py-3 " style="background-color: rgba(22, 19, 19, 0.774); border-radius: 30px; ">
+                PROMOCIONES</h3>
+            <p class="display-6 py-2 px-2"
+                style="background-color: rgba(22, 19, 19, 0.774); width: 90%; margin-left: 5%; margin-right: 5%; border-radius: 30px; color: rgb(255, 215, 0);">
+                Por la compra de 2 pasteles, llevate un regalo sorpresa.</p>
+            <div onclick="window.location.href='https://web.whatsapp.com/'">
+                <button class="boton">COMPRAR COMBO</button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- GIF GENERAL -->
+    <div class="text-center py-0">
+        <img width="100%" height="650px" src="imagenes/gif/choco2.gif" class="img-flud gif-dos" alt="mas pasteles"
+            class="img-fluid mb-3">
+    </div>
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+        <div id="bottom"></div>
+        <section class="text-light py-5 pie">
+            <div class="container">
+                <div class="row sep">
+                    <!-- NAVEGACION DE ABAJO -->
+                    <div class="col-md-4">
+                        <nav>
+                            <h5>Navegación</h5>
+                            <ul class="list-unstyled">
+                                <li class="col"><a href="index.html" class="col">Inicio</a></li>
+                                <li><a href="tienda.html" class="col">Tienda</a></li>
+                                <li><a href="conocenos.html" class="col">Conócenos</a></li>
+                                <li><a href="contactanos.html" class="col">Contáctanos</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <!-- NUMERO Y ENTREGAS -->
+                    <div class="col-md-4">
+                        <h4>Contáctanos</h4>
+                        <ul class="list-unstyled">
+                            <!-- En "CORREO_SELECCIONADO" inserte el correo electronico con que se quiere contactar -->
+                            <li><a href="CORREO_SELECCIONADO" class="col">ejemplo_correo.com</a>
+                            </li>
+                            <!-- En el apartado de "LINK", se coloca el hipervinculo de whatsapp o telegram -->
+                            <li><a href="LINK" class="col">0900000000</a></li>
+                             <!-- En el apartado de "LINK", se coloca el hipervinculo de ubicacion en el mapa -->
+                            <li><a href="LINK" class="col">Andres Duran y Alonso de Angulo</a></li>
+                        </ul>
+                    </div>
+                    <!-- REDES SOCIALES -->
+                    <div class="col-md-4">
+                        <h4>Redes Sociales</h4>
+                        <div class="d-flex gap-3 ">
+                            <!-- En el apartado de "href", se coloca el hipervinculo de la red social elegida-->
+                            <a href="https://www.facebook.com/?locale=es_LA" target="_blank" class="text-light fs-2">
+                                <i class="bi bi-facebook logos"></i>
+                            </a>
+                            <!-- En el apartado de "href", se coloca el hipervinculo de la red social elegida-->
+                            <a href="https://www.tiktok.com/foryou" target="_blank" class="text-light fs-2">
+                                <i class="bi bi-tiktok logos"></i>
+                            </a>
+                            <!-- En el apartado de "href", se coloca el hipervinculo de la red social elegida-->
+                            <a href="https://www.instagram.com" target="_blank" class="text-light fs-2">
+                                <i class="bi bi-instagram logos"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+</body>
+
+</html>

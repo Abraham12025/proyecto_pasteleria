@@ -1,0 +1,558 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+
+/* ....................... */
+
+.bg-section {
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 0;
+}
+
+.head {
+  background-color: #f68080;
+}
+
+body {
+  padding-top: 65px;
+  /* Ajustá este valor al alto real de tu navbar */
+}
+
+p {
+  /*texto generico*/
+  font-family: 'Quicksand', serif;
+  color: #4E4E4E;
+}
+
+.pa2 {
+  color: white;
+}
+
+/* SECCION DE PIE DE PAGINA */
+footer {
+  background-color: #9d4646;
+
+}
+
+.logos {
+  transition: color 0.5s ease;
+
+}
+
+/* logos de redes */
+.logos:hover {
+  color: #260202;
+  /* O el color pastel que estés usando */
+  transition: color 0.3s ease;
+
+}
+
+footer a {
+  text-decoration: none;
+  /* Quita la línea */
+  color: #ffffff;
+  /* Color base del ícono (puede ser otro) */
+  transition: color 0.3s ease;
+}
+
+
+.col:hover {
+  color: #090101;
+  /* Color pastel al pasar el cursor */
+}
+
+
+.men {
+  /*titulos y pasteles*/
+  font-family: 'Yeseva One', serif;
+  color: #4E4E4E;
+  transition: color 0.5s ease, transform 0.5s ease;
+}
+
+.menu-c {
+  background-color: #FFA8A8;
+  border: 2px;
+  border-radius: 10px;
+  transition: background-color 0.5s ease, transform 0.5s ease;
+}
+
+.menu-c:hover {
+  background-color: #FFA8A8;
+  transform: scale(1.00);
+}
+
+.nav-item.dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0;
+  /* Evita salto */
+}
+
+.nav-link.dropdown-toggle::after {
+  display: none;
+}
+
+
+.boton {
+  background-color: #e86161;
+  color: white;
+  padding: 10px 20px;
+  border: 2px;
+  border-radius: 10px;
+  transition: background-color 1s ease, transform 0.8s ease;
+  /* <- aquí la transición */
+  font-family: 'Dancing Script', serif;
+}
+
+
+.boton:hover {
+  background-color: #942217;
+  transform: scale(1.55);
+  /* agranda un 5% */
+
+}
+
+.boton2 {
+  background-color: #e86161;
+  color: white;
+  padding: 10px 20px;
+  border: 2px;
+  border-radius: 10px;
+  transition: background-color 1s ease, transform 0.8s ease;
+  /* <- aquí la transición */
+  font-family: 'Dancing Script', serif;
+
+}
+
+.boton2:hover {
+  background-color: #942217;
+  transform: scale(1.10);
+  /* agranda un 5% */
+
+}
+
+.boton3 {
+  background-color: #FFA8A8;
+  color: black;
+  padding: 7px 10px;
+  border-radius: 10px;
+  transition: background-color 0.5s ease, transform 0.5s ease;
+  /* <- aquí la transición */
+}
+
+.boton3:hover {
+  background-color: #FFA8A8;
+  transform: scale(1.10);
+}
+
+
+.flotando {
+  animation: flotar 2.5s ease-in-out infinite;
+}
+
+/* Definimos la animación */
+@keyframes flotar {
+  0% {
+    transform: translateX(-15px);
+  }
+
+  25% {
+    transform: translateY(-15px);
+  }
+
+  /* sube */
+  50% {
+    transform: translateX(15px);
+  }
+
+  /* sube */
+  75% {
+    transform: translateY(15px);
+  }
+
+  /* vuelve a bajar */
+  100% {
+    transform: translateX(-15px);
+  }
+}
+
+
+
+/* Separacion de cuadors de footer */
+
+@media (max-width: 760px) {
+
+  .sep {
+    gap: 20px;
+  }
+
+
+}
+
+
+@media (max-width: 300px) {
+  .gif-dos {
+    height: 150px;
+  }
+
+
+
+}
+
+
+@media (max-width: 768px) {
+
+  /* Oculta el submenú de Inicio en tablets y móviles */
+  #menuInicio+.dropdown-menu {
+    display: none !important;
+  }
+
+  #menuTienda+.dropdown-menu {
+    display: none !important;
+  }
+
+  #menuConocenos+.dropdown-menu {
+    display: none !important;
+  }
+
+  #menuContactanos+.dropdown-menu {
+    display: none !important;
+  }
+
+
+
+
+  /*Control de tamaño de flecha en pantallas mas pequeñas*/
+  .boton3 {
+    background-color: #FFA8A8;
+    color: black;
+    padding: 5px 5px;
+    border-radius: 10px;
+    transition: background-color 0.5s ease, transform 0.5s ease;
+    /* <- aquí la transición */
+  }
+}
+
+/*Estilo de letra*/
+
+.leboni {
+  /*titulos y pasteles*/
+  font-family: 'Yeseva One', serif;
+  color: #4E4E4E;
+  transition: color 0.5s ease, transform 0.5s ease;
+}
+
+.leboni:hover {
+  color: #732C2C;
+  transform: scale(1.01);
+
+}
+
+/*Letra regalo*/
+.rega {
+  /*titulos y pasteles*/
+  font-family: 'Yeseva One', serif;
+  color: #4E4E4E;
+  transition: color 0.5s ease, transform 0.5s ease;
+}
+
+
+.dancing {
+  /*para los botones*/
+  font-family: 'Dancing Script', serif;
+}
+
+
+/* especial de regalo, el arreglo esta bien, solo hay que agrandar la imagen */
+.rega {
+  padding: 100px;
+}
+
+
+/* modificacion para cambio de imagen de fondo */
+.rega-mostrar {
+  background-image: url('imagenes/regalo/regalo-george-dolgikh.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Fondo para pantallas pequeñas */
+@media (max-width: 425px) {
+  .rega-mostrar {
+    background-image: url('imagenes/regalo/regalo-george-dolgikh - corto.jpg');
+    /* usa aquí tu imagen adaptada */
+  }
+}
+
+
+/* reparacion texto de regalo */
+
+
+
+
+/* TIENDA PAGINA MODIFICACIONES */
+
+.promo {
+  background: linear-gradent(to right, rgb(158, 54, 54), rgb(214, 214, 86));
+
+
+}
+
+.roga {
+  /*titulos y pasteles*/
+  font-family: 'Yeseva One', serif;
+  color: rgb(255, 215, 0);
+  transition: color 0.5s ease, transform 0.5s ease;
+}
+
+
+
+/* CONOCENOS PAGINA MODIFICAIONES */
+
+.color-ga {
+  background-color: #FFA8A8;
+  color: black;
+  padding: 7px 10px;
+  border-radius: 10px;
+  transition: background-color 0.5s ease, transform 0.5s ease;
+  /* <- aquí la transición */
+}
+
+.expan {
+  transition: transform 0.8s ease;
+}
+
+.expan:hover {
+  transform: scale(1.20);
+}
+
+
+/* esto es para el logo */
+.expan2 {
+  transition: transform 0.8s ease;
+}
+
+.expan2:hover {
+  transform: scale(1.04);
+}
+
+/* ....................... */
+
+
+
+.small-card {
+  font-size: 0.9rem;
+  border-radius: 1rem;
+}
+
+/* CONTACTANOS PAGINA MODIFICADA */
+
+
+/* para la tabala */
+.tabla {
+  /*texto generico*/
+  font-family: 'Quicksand', serif;
+  color: #4E4E4E;
+
+}
+
+.som {
+  transition: transform 0.5s ease;
+  box-shadow: 0 0 15px #FFA8A8;
+}
+
+.som:hover {
+
+  transform: scale(1.00);
+
+}
+
+/* modificacion lineas */
+
+.tabla table,
+.tabla th,
+.tabla td {
+  border-color: #FFA8A8;
+}
+
+/* adaptacion de cuadro a pantallas mas pequeñas */
+@media (max-width: 425px) {
+
+  table.table-sm td,
+  table.table-sm th {
+    font-size: 0.75rem;
+    padding: 0.3rem;
+  }
+
+
+}
+
+/* CAMBIO DE COLOR A PREGUNTAS FRECUENTES */
+
+.accordion-button {
+  background-color: #FFA8A8 !important;
+  /* rosa */
+  color: white !important;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #f07b7b !important;
+  /* rosa también al estar expandido */
+  color: white !important;
+  box-shadow: none;
+  /* opcional: elimina el efecto azul de enfoque */
+}
+
+.accordion-button:focus {
+  box-shadow: none !important;
+}
+
+/* ........................... */
+
+
+/* preguntas frecuentes */
+.faq-container {
+  margin: 0 auto;
+  width: 80%;
+}
+
+@media (min-width: 992px) {
+  .faq-container {
+    width: 60%;
+  }
+}
+
+
+.accordion-button {
+  font-size: 1.5rem;
+  /* Aumenta 1.5 veces (por defecto es ~1rem) */
+}
+
+.accordion-body {
+  font-size: 1.2rem;
+}
+
+/* FORMULARIO DE CONTACTO */
+
+
+
+/*ULTIMOS RETOQUES*/
+
+.rosa {
+
+  background-color: #FFA8A8;
+}
+
+.ima-dul {
+  border-radius: 15px;
+}
+
+
+/* colores flecha de carrusel */
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
+
+@media (max-width: 427px) {
+
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    filter: none !important;
+  }
+}
+
+
+/* INDICADORES DEBAJO DE CARUSEL */
+
+/* Indicadores inactivos (puntos normales) */
+.carousel-indicators [data-bs-target] {
+  background-color: black;
+}
+
+/* Indicador activo */
+.carousel-indicators .active {
+  background-color: black;
+}
+
+@media (max-width: 427px) {
+
+  .carousel-indicators [data-bs-target] {
+    background-color: rgb(255, 255, 255) !important;
+  }
+
+  /* Indicador activo */
+  .carousel-indicators .active {
+    background-color: rgb(255, 255, 255) !important;
+  }
+}
+
+
+/* todas las imagenes se vana a agrandar un poco */
+
+.pan {
+  transition: transform 0.3s ease;
+}
+
+.pan:hover {
+  transform: scale(1.05);
+  /* Aumenta el tamaño en 5% */
+}
+
+
+/* ajuste de logo en el inicio */
+@media (max-width: 350px) {
+  .navbar-brand.expan2 img {
+    width: 195px;
+    height: 30px;
+  }
+}
+
+
+/* imagenes que no se salen */
+
+ .col-6,
+  .col-md-4,F
+  .col-lg-3 {
+    overflow: hidden;
+  }
+
+  /* Efecto de zoom suave */
+  .expan {
+    transition: transform 0.4s ease;
+  }
+
+  .expan:hover {
+    transform: scale(1.1); /* Aumenta hasta un 10% */
+  }
+
+/* PRECIOS DE PRODUCTOS */
+.leboni2 {
+  /*titulos y pasteles*/
+  font-family: 'Yeseva One', serif;
+  color: #000000;
+  transition: color 0.5s ease, transform 0.5s ease;
+}
+
+.leboni2:hover {
+  color: #841919;
+  transform: scale(1.40);
+
+}
+
+
+Elemento de la página Color sugerido Justificación Fondo principal #FFFFFF (blanco) Fondo limpio que deja respirar todo Header / secciones clave #FADADD (rosa pastel) Aporta dulzura sin ser empalagoso Botones principales #FFA8A8 (coral suave) Llamativo,
+moderno y amigable #e86161 #FADADD #FFA8A8 #e86161 Hover de botones #D9A066 (terracota) Contraste cálido y elegante Texto principal #B8875B (cacao claro) Buena legibilidad,
+sin ser negro Detalles/acento #D9A066 o #FFA8A8 Para íconos,
+bordes,
+títulos menores castro

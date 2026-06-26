@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Codificación de caracteres -->
+    <meta charset="UTF-8">
+    <!-- Escalado y diseño responsive en dispositivos móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la página (aparece en la pestaña del navegador) -->
+    <title>La Repostería del Meztiso</title>
+    <!-- Descripción para buscadores (SEO) -->
+    <meta name="description" content="Pastelería Quito">
+    <!-- Autor de la página -->
+    <meta name="author" content="pepito">
+    <!-- Ícono de la página (favicon) -->
+    <link rel="icon" href="imagenes/logo/logo-pesataña.png" type="image/x-icon">
+
+    <!-- Enlace a una hoja de estilos CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Para iconos -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+
+    <!-- Google Fonts -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+
+
+
+</head>
+
+<body id="top">
+
+
+    <!-- MENU -->
+    <header class="bg-dark py-1 heade ">
+        <div class="position-fixed bottom-0 end-0 m-1 mb-3 d-flex gap-2 flecha">
+            <a href="#bottom" class="boton3"
+                style="width: 20px; height: 45px; display: flex; justify-content: center; align-items: center;">
+                <i class="bi bi-arrow-down-circle-fill fs-5"></i>
+            </a>
+
+            <a href="#top" class="boton3"
+                style="width: 20px; height: 45px; display: flex; justify-content: center; align-items: center;">
+                <i class="bi bi-arrow-up-circle-fill fs-5"></i>
+            </a>
+        </div>
+
+        <div class="container">
+            <nav class="navbar navbar-expand-md navbar-light py-0 fixed-top head men">
+                <!-- Logo -->
+                <a class="navbar-brand expan2 " href="index.html">
+                    <img src="imagenes/logo/logo-pagina.png" alt="Logo de marca" width="260px" height="40px">
+                </a>
+
+                <!-- Botón hamburguesa -->
+                <button class="navbar-toggler my-1 mx-1 mt-4" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menú colapsable -->
+                <div class="collapse navbar-collapse justify-content-end " id="menuPrincipal">
+                    <ul class="navbar-nav pt-3 submenu-mobile">
+                        <!-- Submenú desplegable -->
+
+                        <li class="nav-item me-4 dropdown">
+                            <a class="nav-link" href="#top">Inicio</a>
+                            <a class="nav-link dropdown-toggle" href="#" id="menuInicio" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                            </a>
+                            <ul class="dropdown-menu menu-c" aria-labelledby="menuInicio">
+                                <li><a class="dropdown-item" href="index.html#productos">Nuestros productos</a></li>
+                                <li><a class="dropdown-item" href="index.html#degustacion">Degustación</a></li>
+                                <li><a class="dropdown-item" href="index.html#regalo">Haz un regalo</a></li>
+                                <li><a class="dropdown-item" href="index.html#filosofia">Nuestra filosofía</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Submenú de TIENDA -->
+                        <li class="nav-item me-4 dropdown">
+                            <a class="nav-link" href="tienda.html">Tienda</a>
+                            <a class="nav-link dropdown-toggle" href="#" id="menuTienda" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"></a>
+                            <ul class="dropdown-menu menu-c" aria-labelledby="menuTienda">
+                                <li><a class="dropdown-item" href="tienda.html#productos">Productos</a></li>
+                                <li><a class="dropdown-item" href="tienda.html#degustacion">Degustación</a></li>
+                                <li><a class="dropdown-item" href="tienda.html#promociones">Promociones</a></li>
+                            </ul>
+                        </li>
+                        <!-- Submenú de CONOCENOS -->
+                        <li class="nav-item me-4 dropdown">
+                            <a class="nav-link" href="conocenos.html">Conócenos</a>
+                            <a class="nav-link dropdown-toggle" href="#" id="menuConocenos" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"></a>
+                            <ul class="dropdown-menu menu-c" aria-labelledby="menuConocenos">
+                                <li><a class="dropdown-item" href="conocenos.html#filosofia">Nuestra Filosofía</a></li>
+
+                                <li><a class="dropdown-item" href="conocenos.html#galeria">Galería</a></li>
+                                <li><a class="dropdown-item" href="conocenos.html#recomendaciones">Nuestros Clientes</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Submenú de CONOCENOS -->
+                        <li class="nav-item me-4 dropdown">
+                            <a class="nav-link" href="contactanos.html">Contáctanos</a>
+                            <a class="nav-link dropdown-toggle" href="#" id="menuContactanos" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"></a>
+                            <ul class="dropdown-menu menu-c" aria-labelledby="menuContactanos">
+                                <li><a class="dropdown-item" href="contactanos.html#informacion">Información</a></li>
+                                <li><a class="dropdown-item" href="contactanos.html#domicilio">Entregas</a>
+                                </li>
+                                <li><a class="dropdown-item" href="contactanos.html#regalo">Haz un regalo</a></li>
+                                <li><a class="dropdown-item" href="contactanos.html#preguntas">¿Dudas?</a>
+                                <li><a class="dropdown-item" href="contactanos.html#formulario">Hablemos</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Imagen de fondo -->
+
+    <section>
+        <div class="py-0">
+            <div id="slider-codersfree" class="carousel slide carousel-dark" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button class="active" data-bs-target="#slider-codersfree" data-bs-slide-to="0"></button>
+                    <button data-bs-target="#slider-codersfree" data-bs-slide-to="1"></button>
+                    <button data-bs-target="#slider-codersfree" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner carousel-fade">
+                    <div class="carousel-item active" data-bs-interval="5000">
+                        <img class="d-block w-100" src="imagenes/carusel/pfresa.png" alt="">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="5000">
+                        <img class="d-block w-100" src="imagenes/carusel/pchocolate.png" alt="">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="5000">
+                        <img class="d-block w-100" src="imagenes/carusel/galletas.png" alt="">
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" data-bs-target="#slider-codersfree" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" data-bs-target="#slider-codersfree" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vista de tienda -->
+    <section class="py-5 text-center" id="productos">
+        <div class="container pt-5">
+            <div class="mb-5">
+                <h3 class="display-5 mb-4 leboni">NUESTROS PRODUCTOS</h3>
+                <a class="dropdown-item" href="tienda.html#productos">
+                    <button class="mt-2 boton dancing">VER PRODUCTOS</button>
+                </a>
+            </div>
+            <div class="row g-4">
+
+                <!-- Carta 1: Pasteles -->
+                <div class="col-md-4">
+                    <div class="card h-100" style="border-radius: 20px; border: 1px solid #ddd;">
+                        <img src="imagenes/dulces/pastel2.jpg" class="card-img-top" alt="pastel"
+                            style="border-radius: 20px 20px 0 0;">
+                        <div class="card-body d-flex flex-column" style="border-radius: 0 0 20px 20px;">
+                            <h4 class="card-title leboni">Pasteles</h4>
+                            <p class="card-text qui cacao">Deléitate con nuestra deliciosa selección de tortas y
+                                pasteles.</p>
+                            <a href="tienda.html#productos" class="mt-auto">
+                                <button class="mt-3 fs-5 boton2 w-100">... MIRAR ...</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carta 2: Galletas -->
+                <div class="col-md-4">
+                    <div class="card h-100" style="border-radius: 20px; border: 1px solid #ddd;">
+                        <img src="imagenes/dulces/galletas.jpg" class="card-img-top" alt="galletas"
+                            style="border-radius: 20px 20px 0 0;">
+                        <div class="card-body d-flex flex-column" style="border-radius: 0 0 20px 20px;">
+                            <h4 class="card-title leboni">Galletas</h4>
+                            <p class="card-text">Toma un pequeño descanso con algunos de nuestros bocadillos.</p>
+                            <a href="tienda.html#productos" class="mt-auto">
+                                <button class="mt-3 fs-5 boton2 w-100">... MIRAR ...</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carta 3: Chocolates -->
+                <div class="col-md-4">
+                    <div class="card h-100" style="border-radius: 20px; border: 1px solid #ddd;">
+                        <img src="imagenes/dulces/bohemios.jpg" class="card-img-top" alt="chocolates"
+                            style="border-radius: 20px 20px 0 0;">
+                        <div class="card-body d-flex flex-column" style="border-radius: 0 0 20px 20px;">
+                            <h4 class="card-title leboni">Chocolates</h4>
+                            <p class="card-text">Disfruta de nuestra selección de pequeños postres que tenemos para ti.
+                            </p>
+                            <a href="tienda.html#productos" class="mt-auto">
+                                <button class="mt-3 fs-5 boton2 w-100">... MIRAR ...</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CAJA DE DEGUSTACION -->
+    <section class="bg-light py-5" id="degustacion">
+        <div class="container pt-5">
+            <div class="row align-items-center">
+
+                <!-- Texto -->
+                <div class="col-md-6 mb-4 mb-md-0 text-center ">
+                    <h3 class="display-6 leboni">CAJA DE DEGUSTACIÓN</h3>
+                    <p class="fs-5">Descubre la alegría en cada bocado. Nuestro surtido de muestras está hecho para
+                        endulzar tu día como te mereces. ¡Animate!</p>
+                </div>
+
+                <!-- Imagen y botón -->
+                <div class="col-md-6 text-center d-flex flex-column align-items-center">
+                    <img style="border-radius: 40px;" src="imagenes/caja de degustacion/caja-sufyan.jpg"
+                        class="img-fluid mb-3 flotando" alt="no veo">
+                    <!-- <p>Foto de <a href="https://unsplash.com/@jsufyan" target="_blank">Sufyan</a> en <a href="https://unsplash.com" target="_blank">Unsplash</a>.</p> -->
+
+                    <a class="dropdown-item" href="tienda.html#productos"><button class="boton">... MIRAR
+                            ...</button></a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HAZ UN REGALO -->
+    <section class="container-fluid mt-5 bg-section text-center rega rega-mostrar"
+        style="background-image: url('imagenes/regalo/regalo-george-dolgikh-esperan.jpg');" id="regalo">
+        <!-- <p>Foto de <a href="https://www.pexels.com/@GeorgeDolgikh" target="_blank">George Dolgikh</a> en <a href="https://www.pexels.com" target="_blank">Pexels</a>.</p> -->
+
+        <div class="container  pt-5 regalo-container">
+            <h3 class="display-6 " style="color: white;">HAZ UN REGALO</h3>
+            <p class="fs-4" style="color: white;">Sorprende a alguien especial con un detalle lleno de sabor. Nuestros
+                postres son el regalo perfecto para compartir alegría.</p>
+            <a class="dropdown-item" href="tienda.html#productos"><button class="boton">VER CATALOGO</button></a>
+        </div>
+    </section>
+
+    <!-- FILOSOFIA -->
+    <section class="py-5" id="filosofia">
+        <div class="container pt-5">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h3 class="display-6 leboni">FILOSOFÍA</h3>
+                    <p class="fs-5" style="text-align: justify;">
+                        El propósito de nuestro negocio es poder hacer que más personas puedan conocer y degustar los
+                        mejores y más curiosos dulces que ha podido crear el ser humano. Procuramos que detrás de la
+                        creación
+                        de estos, tanto en el negocio como en las manos que los elaboran, se guíen por el trabajo duro,
+                        la
+                        honestidad, el respeto, la integridad y el aprovechamiento de recursos. De nosotros pueden
+                        esperar degustaciones hechas de tal forma que, si no son un regalo para la vida, por lo menos
+                        intentan serlo. Lo que podemos definir que nos hace especiales es que buscamos mantener un
+                        equilibrio entre el sustento económico y procurar llevar una experiencia agradable a cada uno de
+                        los clientes que confían en nuestros servicios.
+                    </p>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="imagenes/filosofia/filosofia1.jpg" class="img-fluid ima-dul pan" alt="imagen gif"
+                        style="width: 60%;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- GIF GENERAL -->
+    <div class="text-center py-0">
+        <img width="100%" height="650px" src="imagenes/gif/choco2.gif" class="img-flud gif-dos" alt="mas pasteles"
+            class="img-fluid mb-3">
+    </div>
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+        <div id="bottom"></div>
+        <section class="text-light py-5 pie">
+            <div class="container">
+                <div class="row sep">
+                    <!-- NAVEGACION DE ABAJO -->
+                    <div class="col-md-4">
+                        <nav>
+                            <h5>Navegación</h5>
+                            <ul class="list-unstyled">
+                                <li class="col"><a href="index.html" class="col">Inicio</a></li>
+                                <li><a href="tienda.html" class="col">Tienda</a></li>
+                                <li><a href="conocenos.html" class="col">Conócenos</a></li>
+                                <li><a href="contactanos.html" class="col">Contáctanos</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <!-- NUMERO Y ENTREGAS -->
+                    <div class="col-md-4">
+                        <h4>Contáctanos</h4>
+                        <ul class="list-unstyled">
+                            <!-- En "CORREO_SELECCIONADO" inserte el correo electronico con que se quiere contactar -->
+                            <li><a href="CORREO_SELECCIONADO" class="col">ejemplo_correo.com</a>
+                            </li>
+                            <!-- En el apartado de "LINK", se coloca el hipervinculo de whatsapp o telegram -->
+                            <li><a href="LINK" class="col">0900000000</a></li>
+                            <!-- En el apartado de "LINK", se coloca el hipervinculo de ubicacion en el mapa -->
+                            <li><a href="LINK" class="col">Andres Duran y Alonso de Angulo</a></li>
+                        </ul>
+                    </div>
+                    <!-- REDES SOCIALES -->
+                    <div class="col-md-4">
+                        <h4>Redes Sociales</h4>
+                        <div class="d-flex gap-3 ">
+                            <!-- En el apartado de "href", se coloca el hipervinculo de la red social elegida-->
+                            <a href="https://www.facebook.com/?locale=es_LA" target="_blank" class="text-light fs-2">
+                                <i class="bi bi-facebook logos"></i>
+                            </a>
+                            <!-- En el apartado de "href", se coloca el hipervinculo de la red social elegida-->
+                            <a href="https://www.tiktok.com/foryou" target="_blank" class="text-light fs-2">
+                                <i class="bi bi-tiktok logos"></i>
+                            </a>
+                            <!-- En el apartado de "href", se coloca el hipervinculo de la red social elegida-->
+                            <a href="https://www.instagram.com" target="_blank" class="text-light fs-2">
+                                <i class="bi bi-instagram logos"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+</body>
+
+</html>
